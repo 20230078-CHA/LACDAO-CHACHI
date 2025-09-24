@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Web Portfolio</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+  <link rel="stylesheet" href="style.css">
+
+  <style>
+    body {
+      padding-top: 70px;
+      background-color: #1a1a1a;
+      color: #fff;
+    }
+    .profile-img {
+      width: 300px;
+      height: 300px;
+      object-fit: cover;
+      border-radius: 50%;
+      border: 4px solid #6C63FF;
+    }
+    .progress-bar {
+      background-color: #ff3385;
+    }
+    .section {
+      margin-top: 80px;
+    }
+    h1, h2, h3 {
+      color: #6C63FF;
+    }
+  </style>
+</head>
+<body> 
+
+<!-- ===== HEADER / NAVBAR ===== -->
+<header>
+  <nav class="navbar navbar-expand-lg fixed-top navbar-dark bg-dark shadow">
+    <div class="container-fluid"> 
+      <a class="navbar-brand" href="#home">My Portfolio</a>
+  
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" 
+              aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      
+      <!-- Navbar -->
+      <div class="collapse navbar-collapse" id="navbarNav" >
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link active" href="#home"><i class="bi bi-house-door"></i> Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#education">Education</a></li>
+          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" id="othersDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+              Others
+            </a>
+            <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="othersDropdown">
+              <li><a class="dropdown-item" href="#summary">Professional Summary</a></li>
+              <li><a class="dropdown-item" href="#awards">Excellence / Awards</a></li>
+              <li><a class="dropdown-item" href="#hobbies">Hobbies</a></li>
+              <li><a class="dropdown-item" href="#work">Work Experience</a></li>
+              <li><a class="dropdown-item" href="#projects">Projects</a></li>
+            </ul>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+</header>
+
+
+<!-- ===== MAIN CONTENT ===== -->
+<main>
+
+<!-- Home Section -->
+<section id="home" class="container text-center py-5">
+  <img src="chachi.jpg" class="profile-img mb-3" alt="Profile Picture">
+  <h1>Charise Anne D. Lacdao</h1>
+  <h2 style="color: white;">Web Developer</h2>
+  <p class="lead" style="color: #fff;">
+    I am a dedicated and enthusiastic College student with a strong interest in technology and innovation. 
+    I enjoy exploring new ideas, solving problems, and applying practical solutions through projects. 
+  </p>
+  <a href="resume.html" class="btn btn-primary mt-3">MY APPLICATION LETTER</a>
+</section>
+
+<!-- Professional Summary -->
+<section id="summary" class="container section">
+  <div class="row align-items-center">
+    <div class="col-md-5 text-center">
+      <img src="image.png" class="img-fluid rounded shadow">
+    </div>
+    <div class="col-md-7">
+      <h1 class="mb-4">Professional Summary</h1>
+      <p>
+        I am a passionate Web Developer with experience in front-end and back-end technologies. 
+        Skilled in HTML, CSS, and modern frameworks, I enjoy creating interactive and user-friendly websites.
+      </p>
+
+      <h3 class="mt-4">Preferred Skills</h3>
+      <div class="mb-3">
+        <label>HTML & CSS</label>
+        <div class="progress"><div class="progress-bar" style="width:90%"></div></div>
+      </div>
+      <div class="mb-3">
+        <label>Microsoft Excel</label>
+        <div class="progress"><div class="progress-bar" style="width:75%"></div></div>
+      </div>
+      <div class="mb-3">
+        <label>Responsive Design</label>
+        <div class="progress"><div class="progress-bar" style="width:85%"></div></div>
+      </div>
+      <div class="mb-3">
+        <label>Backend Basics</label>
+        <div class="progress"><div class="progress-bar" style="width:70%"></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Education -->
+<section id="education" class="container section">
+  <div class="row align-items-center flex-md-row-reverse">
+    <div class="col-md-5 text-center">
+      <img src="graduate.png" class="img-fluid rounded shadow">
+    </div>
+    <div class="col-md-7">
+      <h1>Educational Attainment</h1>
+      <h3>College</h3>
+      <p>CSTC College of Sciences, Technology & Communications, Inc. – BSIT (Ongoing)</p>
+      <h3>Senior High</h3>
+      <p>Atimonan Comprehensive High School – GAS Strand (2022)</p>
+      <h3>High School</h3>
+      <p>Holy Child Jesus College (2020)</p>
+      <h3>Elementary</h3>
+      <p>Villafuerte Elementary School (2016)</p>
+    </div>
+  </div>
+</section>
+
+<!-- Awards -->
+<section id="awards" class="container section">
+  <div class="row align-items-center">
+    <div class="col-md-5 text-center">
+      <img src="college.jpg" class="img-fluid rounded shadow">
+    </div>
+    <div class="col-md-7">
+      <h1>Excellence & Awards</h1>
+      <ul>
+        <li>🏅 Athlete Award (College)</li>
+        <li>🏅 With Honor, Leadership & Sports Awards (Senior High)</li>
+        <li>🏅 Best in Science & English, Sports Excellence (High School)</li>
+        <li>🏅 Kindness, Best Student, Academic Excellence (Elementary)</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- Hobbies -->
+<section id="hobbies" class="container section">
+  <div class="row align-items-center flex-md-row-reverse">
+    <div class="col-md-5 text-center">
+      <img src="myhobbies.png" class="img-fluid rounded shadow">
+    </div>
+    <div class="col-md-7">
+      <h1>Hobbies</h1>
+      <p>🎮 Playing Online Games</p>
+      <p>📚 Reading Manga</p>
+      <p>💻 Watching Movies/Anime</p>
+      <p>🍳 Cooking</p>
+    </div>
+  </div>
+</section>
+
+<!-- Work Experience -->
+<section id="work" class="container section">
+  <div class="row align-items-center">
+    <div class="col-md-5 text-center">
+      <img src="image copy 7.png" class="img-fluid rounded shadow">
+    </div>
+    <div class="col-md-7">
+      <h1>Work Experience</h1>
+      <p><strong>Quezelco (2022)</strong> – Intern</p>
+      <p><strong>Qualcom Dubai (2025)</strong> – Part time / Work From Home</p>
+    </div>
+  </div>
+</section>
+
+<!-- Projects -->
+<section id="projects" class="container section">
+  <div class="row align-items-center">
+    <div class="col-md-5 text-center">
+      <img src="myprojects.png" class="img-fluid rounded shadow">
+    </div>
+    <div class="col-md-7">
+      <h1>Projects Accomplished</h1>
+      <p><strong>💡 Water Station Management System</strong> – A system to manage operations with inventory, sales, and waste reduction.</p>
+      <p><strong>💡 Apartment Management System</strong> – Helps landlords manage tenants, rent, and maintenance.</p>
+      <p><strong>💡 FurniView AR</strong> – An AR app for real-time furniture visualization and customization.</p>
+      <p><strong>💡 AtiMove</strong> – A cultural RPG web game that promotes local history and values.</p>
+    </div>
+  </div>
+</section>
+
+<!-- About -->
+<section id="about" class="container section">
+  <div class="row align-items-center flex-md-row-reverse">
+    <div class="col-md-5 text-center">
+      <img src="chacha.jpeg" class="profile-img">
+    </div>
+    <div class="col-md-7">
+      <h1>About Me</h1>
+      <div >
+        <p><strong style="color: #6C63FF;">Name:</strong> Charise Anne Lacdao</p>
+        <p><strong style="color: #6C63FF;">Age:</strong> 22</p>
+        <p><strong style="color: #6C63FF;">Height:</strong> 5'4</p>
+        <p><strong style="color: #6C63FF;">Weight:</strong> 46 kg</p>
+        <p><strong style="color: #6C63FF;">Address:</strong> Teacher's Village, Atimonan, Quezon</p>
+        <p><strong style="color: #6C63FF;">Status:</strong> Single</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ===== FOOTER ===== -->
+<footer class="text-center py-3 bg-dark text-light">
+  <p>&copy; 2025 Charise Anne Lacdao | For more info contact me:</p>
+  <p>
+    📧 <a href="mailto:chachalacdao12@gmail.com" class="footer-link text-light">chachalacdao12@email.com</a> |
+    📱 <a href="tel:+639518644486" class="footer-link text-light">+63 9518644486</a>
+  </p>
+  <div class="social-icons">
+    <a href="https://www.facebook.com/share/18d36bB8Qz/" target="_blank" class="footer-link text-light me-3">
+      <i class="bi bi-facebook"></i>
+    </a>
+    <a href="https://www.instagram.com/chachidiamante" target="_blank" class="footer-link text-light">
+      <i class="bi bi-instagram"></i>
+    </a>
+  </div>
+</footer>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

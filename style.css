@@ -1,0 +1,258 @@
+/* ================= GENERAL ================= */
+html {
+  scroll-behavior: smooth;
+ 
+}
+
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #000000; 
+  color: #2c2c2c;
+  margin-top: 70px;
+  padding-bottom: 80px; 
+  position: relative;
+}
+
+section {
+  padding: 60px 20px;
+  text-align: center;
+  border-bottom: 1px solid #ddd;
+}
+
+/* General section centering */
+section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;   /* center horizontally */
+  justify-content: center; /* center vertically if content height allows */
+  text-align: center;
+  padding: 60px 20px; /* space inside section */
+  margin: 0 auto;
+  max-width: 900px; /* keeps it nice on big screens */
+}
+
+/* Images inside sections should always center */
+section img {
+  display: block;
+  margin: 0 auto 20px auto;
+}
+
+/* Make buttons consistent */
+section .btn {
+  margin-top: 20px;
+}
+
+/* Optional: Footer also centered */
+footer {
+  text-align: center;
+  padding: 20px;
+}
+
+
+/* ================= NAVBAR ================= */
+.navbar {
+  background-color: #2b2d42;
+  padding: 0.8rem 1rem;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.navbar-brand {
+  font-weight: bold;
+  font-size: 1.5rem;
+  color: #ffffff !important;
+}
+
+.navbar-nav .nav-link {
+  color: #dcdde1 !important;
+  font-weight: 500;
+  border-radius: 8px;
+  padding: 0.5rem 1rem;
+  transition: all 0.3s ease;
+}
+
+.navbar-nav .nav-link:hover,
+.navbar-nav .nav-link.active {
+  color: #6C63FF !important;
+}
+
+.navbar-toggler {
+  border: none;
+}
+.navbar-toggler:focus {
+  box-shadow: none;
+}
+.navbar-toggler-icon {
+  background-image: url("data:image/svg+xml;charset=utf8,%3Csvg viewBox='0 0 30 30' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath stroke='white' stroke-width='2' stroke-linecap='round' d='M4 7h22M4 15h22M4 23h22'/%3E%3C/svg%3E");
+}
+
+/* ================= PROFILE ================= */
+.profile-img {
+  width: 180px;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 4px solid #ff3385;
+  box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+  margin-bottom: 20px;
+}
+
+.subtitle {
+  color: white;
+  font-weight: 100;
+}
+
+/* ================= BUTTONS ================= */
+.btn-primary {
+  background-color: #6C63FF;
+  border: none;
+  padding: 0.6rem 1.4rem;
+  font-size: 1rem;
+  border-radius: 25px;
+  transition: all 0.3s ease;
+}
+.btn-primary:hover {
+  background-color: #FF6584;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(255, 101, 132, 0.4);
+}
+
+/* ================= LIST GROUP ================= */
+.list-group-item {
+  background: #ffffff;
+  border: none;
+  margin-bottom: 6px;
+  font-size: 1rem;
+  text-align: left;
+  color: #2c2c2c;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+}
+
+/* ================= HEADINGS ================= */
+h1, h2, h3, h5 {
+  color: #6C63FF ;
+  font-weight: bold;
+}
+
+p{
+  color: white;
+}
+.text-center {
+  color: #6C63FF;
+  font-weight: bolder;
+}
+
+.lead {
+  color: #555; 
+  font-style: italic;
+  font-weight: 400;
+}
+
+/* ================= PROGRESS BAR ================= */
+.progress-bar {
+  background-color: #ff3385;
+}
+
+label{
+  color: white;
+}
+
+/* ================= CERTIFICATES ================= */
+.certificate-img {
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+  filter: blur(2px);
+}
+
+/* ================= EDUCATION ================= */
+.content-text {
+  flex: 1;
+  padding-right: 30px;
+}
+.edu-title {
+  color: #ff83b4;
+  font-weight: 100;
+  margin-bottom: 8px;
+}
+.edu-text {
+  color: #ffffff;
+}
+.education-img {
+  width: 500px;
+  height: 500px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+/* ================= AWARDS ================= */
+.awards-title {
+  color: #ff3385;
+}
+.fixed-award-img {
+  height: 200px;
+  object-fit: cover;
+  width: 100%;
+}
+
+/* ================= HOBBIES ================= */
+.hobbies-title {
+  color: #ffffff;
+}
+.fixed-img {
+  height: 200px;
+  object-fit: cover;
+  width: 100%;
+}
+
+/* ================= WORK ================= */
+.work-title {
+  color: #ffffff;
+}
+.work-img {
+  max-width: 250px;
+  width: 100%;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.4);
+}
+.work-list .list-group-item {
+  background-color: #3a3a3a;
+  color: #fff;
+  border: none;
+  margin-bottom: 10px;
+  border-radius: 8px;
+}
+
+/* ================= PROJECTS ================= */
+.projects-title {
+  color: white;
+}
+
+/* ================= ABOUT ================= */
+
+/* ================= FOOTER ================= */
+footer {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  background: #2b2d42;
+  color: white;
+  padding: 0.8rem;
+  font-size: 0.9rem;
+  text-align: center;
+  box-shadow: 0 -4px 6px rgba(0, 0, 0, 0.1);
+}
+
+footer p {
+  margin: 0.2rem 0;
+}
+
+.footer-link {
+  color: #6C63FF;
+  text-decoration: none;
+  font-weight: 500;
+}
+.footer-link:hover {
+  color: #FF6584;
+}
